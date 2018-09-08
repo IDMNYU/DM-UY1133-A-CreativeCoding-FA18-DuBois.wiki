@@ -2,6 +2,10 @@ Welcome to the wiki for Creative Coding!
 
 Take a look at the [[Syllabus]].
 
+**Assignments**:
+
+[[Assignment 0]] - Getting started
+
 **Human resources**:
 
 Creative Coding GA: 
