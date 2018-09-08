@@ -1,4 +1,4 @@
-Assignment 0
+**Assignment 0**
 
 Due Monday (9/10) at class time.
 
@@ -17,5 +17,5 @@ Try the following:
 ** make the interaction less direct... instead of having the drawing directly follow the mouse, maybe try and have the mouse change the colors.
 ** add more drawing elements for every frame (loop of the draw() function). you can add lines, ellipses, rectangles, but if you look at the [p5.js documentation](https://p5js.org/reference/) under 2D primitives, you'll find some other commands you can try.
 
-* send me a link to your sketch by e-mail, with the subject Assignment 0. we'll look at a few in class!
+* send me a link to your sketch by e-mail, with the subject **Assignment 0**. we'll look at a few in class!
 
