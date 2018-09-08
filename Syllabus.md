@@ -78,37 +78,37 @@ If you are student with a disability who is requesting accommodations, please co
 
 This schedule is subject to change depending on the interests and pace of the class, etc.  In addition, a guest speaker or two will come in and talk about their work to the class; which specific class they appear on depends on their scheduling and availability.
 
-**Week 1 (9/6):** Introduction to the class.  Download and install the P5.js editor and Github.  Variables and simple data types.  
+**Week 1 (9/5):** Introduction to the class.  Download and install the P5.js editor and Github.  Variables and simple data types.  
 
-**Week 2 (9/11, 9/13):** Math and stochastic behavior.  2D Graphics, Color, and Mouse interactivity.
+**Week 2 (9/10, 9/12):** Math and stochastic behavior.  2D Graphics, Color, and Mouse interactivity.
 
-**Week 3 (9/18, 9/20):** Conditionals, loops, and algorithm design.  Keyboard interactivity.  Sprite animation and tweening.
+**Week 3 (9/17, 9/19):** Conditionals, loops, and algorithm design.  Keyboard interactivity.  Sprite animation and tweening.
 
-**Week 4 (9/25, 9/27):** Mapping, filters, and functions.  Data Structures, Arrays, and Strings.  Working with text and fonts.
+**Week 4 (9/24, 9/26):** Mapping, filters, and functions.  Data Structures, Arrays, and Strings.  Working with text and fonts.
 
-**Week 5 (10/2, 10/4):** Objects and classes.  Sound and MIDI.  Using external APIs in Javascript.
+**Week 5 (10/1, 10/3):** Objects and classes.  Sound and MIDI.  Using external APIs in Javascript.
 
-**Week 6 (10/11):** Arduinos, sensors, and HCI.  Serial communication.  Introduction to Node.
+**Week 6 (10/10):** Arduinos, sensors, and HCI.  Serial communication.  Introduction to Node.
 
-**Week 7 (10/16, 10/18):** Modularity and recursion.  Visualization and simulation.  Midterm assigned.
+**Week 7 (10/15, 10/17):** Modularity and recursion.  Visualization and simulation.  Midterm assigned.
 
-**Week 8 (10/23, 10/25):** Image processing.  Midterm due.
+**Week 8 (10/22, 10/24):** Image processing.  Midterm due.
 
-**Week 9 (10/30, 11/1):** Computer vision.
+**Week 9 (10/29, 10/31):** Computer vision.
 
-**Week 10 (11/6, 11/8):** Video access and non-linear narrative.  Decision trees.
+**Week 10 (11/5, 11/7):** Video access and non-linear narrative.  Decision trees.
 
-**Week 11 (11/13, 11/15):** Event handling.  Physics simulations and OpenGL.
+**Week 11 (11/12, 11/14):** Event handling.  Physics simulations and OpenGL.
 
-**Week 12 (11/20):** Complex data structures.  Web calls and APIs, and full-stack development.
+**Week 12 (11/19):** Complex data structures.  Web calls and APIs, and full-stack development.
 
-**Week 13 (11/27, 11/29):** Databases.  Interactive visualization.
+**Week 13 (11/26, 11/28):** Databases.  Interactive visualization.
 
-**Week 14 (12/4, 12/6):** Network communication.  Collaborative systems.
+**Week 14 (12/3, 12/5):** Network communication.  Collaborative systems.
 
-**Week 15 (12/12, TUESDAY - 12/13):** Final Project Meetings, general debugging, a guest speaker.
+**Week 15 (12/10, 12/12):** Final Project Meetings, general debugging, a guest speaker.
 
-**Final (12/19):** Final Project Presentations.
+**Final (12/17):** Final Project Presentations.
 
 Enjoy the class!
 
