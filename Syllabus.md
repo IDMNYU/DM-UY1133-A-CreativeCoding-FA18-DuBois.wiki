@@ -55,7 +55,7 @@ Nature of Code, by Dan Shiffman.  ISBN: 9780985930806.  http://natureofcode.com
 
 Code that we create in class (as well as this syllabus) will be published on the class GitHub:
 
-https://github.com/IDMNYU/DM-UY1133-A-CreativeCoding-FA17-DuBois
+https://github.com/IDMNYU/DM-UY1133-A-CreativeCoding-FA18-DuBois
 
 and we will be doing most of our work on OpenProcessing, a collaborative site for p5.js:
 
