@@ -18,7 +18,7 @@ Here are some links for inspiration:
 
 [Casey Reas' list of drawing machines](https://github.com/REAS/sketchmachine/wiki/Weird-Drawing-Software)
 
-Pablo Garcia's [history of drawing machines](http://video.mit.edu/watch/pablo-garcia-a-brief-history-of-drawing-machines-since-1425-26876/) lecture at MIT.
+Pablo Garcia's [Machine Drawing Drawing Machines](https://vimeo.com/39951217).
 
 Addie Wagenknecht's [Black Hawk Paint](http://placesiveneverbeen.com/index.php/black-hawk-paint/).
 
@@ -29,6 +29,8 @@ Sam Van Doorn's [STYN](http://www.samvandoorn.net/?/web/project-1/) project.
 Tim Knowles' [work](http://www.timknowles.co.uk/Work/tabid/264/Default.aspx) (in particular, check out the Vehicle Motion Drawings and the Postal Works).
 
 Eske Rex's [Drawing Machines](http://www.thisiscolossal.com/2011/04/drawingmachine-by-eske-rex/).
+
+Sougwen Chung's [drone-based artwork](http://sougwen.com).
 
 Modern artists who make work that could be procedurally imitated:
 
