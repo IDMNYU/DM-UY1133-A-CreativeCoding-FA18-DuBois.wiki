@@ -6,6 +6,8 @@ Take a look at the [[Syllabus]].
 
 [[Assignment 0]] - Getting started
 
+[[Assignment 1]] - Drawing machine
+
 **Human resources**:
 
 Creative Coding GA: 
