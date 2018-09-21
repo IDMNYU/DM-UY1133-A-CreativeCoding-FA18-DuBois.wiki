@@ -8,6 +8,8 @@ Take a look at the [[Syllabus]].
 
 [[Assignment 1]] - Drawing machine
 
+[[Assignment 2]] - Animation
+
 **Human resources**:
 
 Creative Coding GA: 
