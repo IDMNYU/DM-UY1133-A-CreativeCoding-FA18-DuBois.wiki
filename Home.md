@@ -10,6 +10,8 @@ Take a look at the [[Syllabus]].
 
 [[Assignment 2]] - Animation
 
+[[Assignment 3]] - Words
+
 **Human resources**:
 
 Creative Coding GA: 
