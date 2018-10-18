@@ -16,6 +16,8 @@ Human Resources:
 
 [[Assignment 3]] - Words
 
+[[Assignment 4]] - Games
+
 **Human resources**:
 
 Creative Coding GA: 
