@@ -12,3 +12,8 @@ There are a few differences between them. Try to code these up:
 
 * In Space Invaders, the sprites (Bricks and Spaceship) aren't simple squares, but more complex shapes that sometimes animate. We got that started with an image-based sprite sheet. See what you can do to make your own.
 
+If you're feeling ambitious, some versions of Space Invaders have the Aliens shooting back, as well as Shields (blobs in between the Spaceship and the Aliens that slowly get whittled away). See what you can make happen.
+
+For reference, there are a ton of Space Invaders-like games on the Internet Archive [here](https://archive.org/details/internetarcade?and%5B%5D=space+invaders&sin=).
+
+Good luck!
