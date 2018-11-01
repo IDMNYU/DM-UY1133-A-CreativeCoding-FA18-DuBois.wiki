@@ -18,6 +18,8 @@ Human Resources:
 
 [[Assignment 4]] - Games
 
+[[MIDTERM]] - The "MIDTERM"
+
 **Human resources**:
 
 Creative Coding GA: 
